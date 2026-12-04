@@ -213,9 +213,27 @@
  ],
  "figure": "reports/motherwell/figures/2026-12-02_at-falkirk.png",
  "footballdata_stats": {
-  "available": false
+  "available": true,
+  "motherwell": {
+   "corners": 7,
+   "fouls": 15,
+   "ht_goals": 0,
+   "red_cards": 1,
+   "shots": 16,
+   "shots_on_target": 6,
+   "yellow_cards": 4
+  },
+  "opponent": {
+   "corners": 4,
+   "fouls": 10,
+   "ht_goals": 0,
+   "red_cards": 0,
+   "shots": 12,
+   "shots_on_target": 3,
+   "yellow_cards": 1
+  }
  },
- "generated_at": "2026-12-03T01:49:19Z",
+ "generated_at": "2026-12-04T03:59:43Z",
  "lineups": {
   "motherwell": {
    "bench": [
@@ -803,7 +821,21 @@
   }
  },
  "market": {
-  "available": false
+  "actual_points": 1,
+  "available": true,
+  "draw_prob": 0.27,
+  "expected_points": 1.25,
+  "favourite": "opponent",
+  "motherwell_loss_prob": 0.402,
+  "motherwell_win_prob": 0.328,
+  "odds": {
+   "away": 2.88,
+   "draw": 3.5,
+   "home": 2.35
+  },
+  "over_2_5_price": 1.61,
+  "points_vs_market": -0.25,
+  "source": "football-data.co.uk (Bet365 pre-match)"
  },
  "match": {
   "attendance": 6684,
@@ -837,9 +869,7 @@
   "status": "STATUS_FULL_TIME",
   "venue": "Falkirk Stadium"
  },
- "notes": [
-  "xG unavailable: football-data row not yet published"
- ],
+ "notes": [],
  "player_lines": {
   "motherwell": {
    "assists": [],
@@ -951,11 +981,11 @@
    "unbeaten": 2,
    "winless": 1,
    "wins": 2,
-   "xg_against": 5.94,
-   "xg_diff": -0.77,
-   "xg_for": 5.17,
-   "xg_games": 4,
-   "xpoints": 5.38
+   "xg_against": 6.68,
+   "xg_diff": 0.45,
+   "xg_for": 7.13,
+   "xg_games": 5,
+   "xpoints": 7.57
   },
   "last5_league": {
    "clean_sheets": 2,
@@ -973,11 +1003,11 @@
    "unbeaten": 2,
    "winless": 1,
    "wins": 2,
-   "xg_against": 5.94,
-   "xg_diff": -0.77,
-   "xg_for": 5.17,
-   "xg_games": 4,
-   "xpoints": 5.38
+   "xg_against": 6.68,
+   "xg_diff": 0.45,
+   "xg_for": 7.13,
+   "xg_games": 5,
+   "xpoints": 7.57
   },
   "season_all": {
    "away_record": "2-5-5",
@@ -998,11 +1028,11 @@
    "unbeaten": 2,
    "winless": 1,
    "wins": 7,
-   "xg_against": 22.37,
-   "xg_diff": -3.86,
-   "xg_for": 18.51,
-   "xg_games": 14,
-   "xpoints": 18.37
+   "xg_against": 23.11,
+   "xg_diff": -2.64,
+   "xg_for": 20.47,
+   "xg_games": 15,
+   "xpoints": 20.56
   },
   "season_league": {
    "away_record": "1-4-3",
@@ -1023,20 +1053,20 @@
    "unbeaten": 2,
    "winless": 1,
    "wins": 4,
-   "xg_against": 22.37,
-   "xg_diff": -3.86,
-   "xg_for": 18.51,
-   "xg_games": 14,
-   "xpoints": 18.37
+   "xg_against": 23.11,
+   "xg_diff": -2.64,
+   "xg_for": 20.47,
+   "xg_games": 15,
+   "xpoints": 20.56
   }
  },
  "schema_version": 1,
  "season": "2026-27",
  "sources": {
   "espn_summary": true,
-  "footballdata_market": false,
-  "footballdata_row": false,
-  "footballdata_xg": false
+  "footballdata_market": true,
+  "footballdata_row": true,
+  "footballdata_xg": true
  },
  "table": {
   "as_of": "when the ESPN summary was fetched, not full time",
@@ -1229,7 +1259,11 @@
   }
  },
  "xg": {
-  "available": false,
-  "source": null
+  "available": true,
+  "diff": 1.22,
+  "motherwell": 1.96,
+  "opponent": 0.74,
+  "source": "football-data.co.uk",
+  "xpoints": 2.19
  }
 }
