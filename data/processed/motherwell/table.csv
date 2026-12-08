@@ -1,6 +1,6 @@
 rank,team,espn_id,played,wins,draws,losses,goal_difference,points,goals_for,goals_against
-1,Celtic,256,17,13,1,3,25,40,41,16
-2,Rangers,257,16,12,3,1,18,39,31,13
+1,Rangers,257,17,13,3,1,19,42,33,14
+2,Celtic,256,17,13,1,3,25,40,41,16
 3,Heart of Midlothian,262,16,10,2,4,22,32,46,24
 4,Falkirk,254,17,7,4,6,5,25,24,19
 5,Dundee United,264,16,6,5,5,-3,23,25,28
@@ -8,6 +8,6 @@ rank,team,espn_id,played,wins,draws,losses,goal_difference,points,goals_for,goal
 7,Dundee,261,17,6,2,9,-9,20,21,30
 8,Motherwell,266,17,4,5,8,-5,17,20,25
 9,Aberdeen,263,17,5,2,10,-7,17,22,29
-10,Hibernian,258,16,5,2,9,-7,17,19,26
+10,Hibernian,258,17,5,2,10,-8,17,20,28
 11,St Mirren,250,17,5,2,10,-18,17,18,36
 12,Kilmarnock,260,17,4,3,10,-15,15,21,36

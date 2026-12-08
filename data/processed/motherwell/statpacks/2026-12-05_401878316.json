@@ -187,9 +187,27 @@
  ],
  "figure": "reports/motherwell/figures/2026-12-05_vs-kilmarnock.png",
  "footballdata_stats": {
-  "available": false
+  "available": true,
+  "motherwell": {
+   "corners": 5,
+   "fouls": 9,
+   "ht_goals": 0,
+   "red_cards": 1,
+   "shots": 12,
+   "shots_on_target": 4,
+   "yellow_cards": 3
+  },
+  "opponent": {
+   "corners": 1,
+   "fouls": 7,
+   "ht_goals": 1,
+   "red_cards": 0,
+   "shots": 16,
+   "shots_on_target": 5,
+   "yellow_cards": 1
+  }
  },
- "generated_at": "2026-12-07T12:52:19Z",
+ "generated_at": "2026-12-08T14:02:04Z",
  "lineups": {
   "motherwell": {
    "bench": [
@@ -757,7 +775,21 @@
   }
  },
  "market": {
-  "available": false
+  "actual_points": 0,
+  "available": true,
+  "draw_prob": 0.238,
+  "expected_points": 1.79,
+  "favourite": "motherwell",
+  "motherwell_loss_prob": 0.245,
+  "motherwell_win_prob": 0.517,
+  "odds": {
+   "away": 3.8,
+   "draw": 3.9,
+   "home": 1.8
+  },
+  "over_2_5_price": 1.52,
+  "points_vs_market": -1.79,
+  "source": "football-data.co.uk (Bet365 pre-match)"
  },
  "match": {
   "attendance": 6473,
@@ -791,9 +823,7 @@
   "status": "STATUS_FULL_TIME",
   "venue": "Fir Park"
  },
- "notes": [
-  "xG unavailable: football-data row not yet published"
- ],
+ "notes": [],
  "player_lines": {
   "motherwell": {
    "assists": [],
@@ -901,11 +931,11 @@
    "unbeaten": 0,
    "winless": 2,
    "wins": 1,
-   "xg_against": 6.48,
-   "xg_diff": -1.66,
-   "xg_for": 4.82,
-   "xg_games": 4,
-   "xpoints": 4.88
+   "xg_against": 7.96,
+   "xg_diff": -2.46,
+   "xg_for": 5.5,
+   "xg_games": 5,
+   "xpoints": 5.66
   },
   "last5_league": {
    "clean_sheets": 1,
@@ -923,11 +953,11 @@
    "unbeaten": 0,
    "winless": 2,
    "wins": 1,
-   "xg_against": 6.48,
-   "xg_diff": -1.66,
-   "xg_for": 4.82,
-   "xg_games": 4,
-   "xpoints": 4.88
+   "xg_against": 7.96,
+   "xg_diff": -2.46,
+   "xg_for": 5.5,
+   "xg_games": 5,
+   "xpoints": 5.66
   },
   "season_all": {
    "away_record": "2-5-5",
@@ -948,11 +978,11 @@
    "unbeaten": 0,
    "winless": 2,
    "wins": 7,
-   "xg_against": 23.11,
-   "xg_diff": -2.64,
-   "xg_for": 20.47,
-   "xg_games": 15,
-   "xpoints": 20.56
+   "xg_against": 24.59,
+   "xg_diff": -3.44,
+   "xg_for": 21.15,
+   "xg_games": 16,
+   "xpoints": 21.33
   },
   "season_league": {
    "away_record": "1-4-3",
@@ -973,20 +1003,20 @@
    "unbeaten": 0,
    "winless": 2,
    "wins": 4,
-   "xg_against": 23.11,
-   "xg_diff": -2.64,
-   "xg_for": 20.47,
-   "xg_games": 15,
-   "xpoints": 20.56
+   "xg_against": 24.59,
+   "xg_diff": -3.44,
+   "xg_for": 21.15,
+   "xg_games": 16,
+   "xpoints": 21.33
   }
  },
  "schema_version": 1,
  "season": "2026-27",
  "sources": {
   "espn_summary": true,
-  "footballdata_market": false,
-  "footballdata_row": false,
-  "footballdata_xg": false
+  "footballdata_market": true,
+  "footballdata_row": true,
+  "footballdata_xg": true
  },
  "table": {
   "as_of": "when the ESPN summary was fetched, not full time",
@@ -1006,26 +1036,26 @@
   },
   "table": [
    {
+    "draws": 3,
+    "espn_id": "257",
+    "goal_difference": 19,
+    "losses": 1,
+    "played": 17,
+    "points": 42,
+    "rank": 1,
+    "team": "Rangers",
+    "wins": 13
+   },
+   {
     "draws": 1,
     "espn_id": "256",
     "goal_difference": 25,
     "losses": 3,
     "played": 17,
     "points": 40,
-    "rank": 1,
+    "rank": 2,
     "team": "Celtic",
     "wins": 13
-   },
-   {
-    "draws": 3,
-    "espn_id": "257",
-    "goal_difference": 18,
-    "losses": 1,
-    "played": 16,
-    "points": 39,
-    "rank": 2,
-    "team": "Rangers",
-    "wins": 12
    },
    {
     "draws": 2,
@@ -1107,9 +1137,9 @@
    {
     "draws": 2,
     "espn_id": "258",
-    "goal_difference": -7,
-    "losses": 9,
-    "played": 16,
+    "goal_difference": -8,
+    "losses": 10,
+    "played": 17,
     "points": 17,
     "rank": 10,
     "team": "Hibernian",
@@ -1179,7 +1209,11 @@
   }
  },
  "xg": {
-  "available": false,
-  "source": null
+  "available": true,
+  "diff": -0.8,
+  "motherwell": 0.68,
+  "opponent": 1.48,
+  "source": "football-data.co.uk",
+  "xpoints": 0.78
  }
 }
