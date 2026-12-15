@@ -227,9 +227,27 @@
  ],
  "figure": "reports/motherwell/figures/2026-12-13_at-hearts.png",
  "footballdata_stats": {
-  "available": false
+  "available": true,
+  "motherwell": {
+   "corners": 8,
+   "fouls": 11,
+   "ht_goals": 0,
+   "red_cards": 0,
+   "shots": 10,
+   "shots_on_target": 2,
+   "yellow_cards": 2
+  },
+  "opponent": {
+   "corners": 6,
+   "fouls": 16,
+   "ht_goals": 2,
+   "red_cards": 0,
+   "shots": 21,
+   "shots_on_target": 11,
+   "yellow_cards": 2
+  }
  },
- "generated_at": "2026-12-14T18:45:50Z",
+ "generated_at": "2026-12-15T22:47:26Z",
  "lineups": {
   "motherwell": {
    "bench": [
@@ -813,7 +831,21 @@
   }
  },
  "market": {
-  "available": false
+  "actual_points": 0,
+  "available": true,
+  "draw_prob": 0.217,
+  "expected_points": 0.73,
+  "favourite": "opponent",
+  "motherwell_loss_prob": 0.613,
+  "motherwell_win_prob": 0.171,
+  "odds": {
+   "away": 5.5,
+   "draw": 4.33,
+   "home": 1.53
+  },
+  "over_2_5_price": 1.5,
+  "points_vs_market": -0.73,
+  "source": "football-data.co.uk (Bet365 pre-match)"
  },
  "match": {
   "attendance": 18659,
@@ -847,9 +879,7 @@
   "status": "STATUS_FULL_TIME",
   "venue": "Tynecastle Park"
  },
- "notes": [
-  "xG unavailable: football-data row not yet published"
- ],
+ "notes": [],
  "player_lines": {
   "motherwell": {
    "assists": [],
@@ -955,11 +985,11 @@
    "unbeaten": 0,
    "winless": 3,
    "wins": 1,
-   "xg_against": 6.05,
-   "xg_diff": -2.3,
-   "xg_for": 3.75,
-   "xg_games": 4,
-   "xpoints": 4.37
+   "xg_against": 7.98,
+   "xg_diff": -3.63,
+   "xg_for": 4.35,
+   "xg_games": 5,
+   "xpoints": 4.89
   },
   "last5_league": {
    "clean_sheets": 1,
@@ -977,11 +1007,11 @@
    "unbeaten": 0,
    "winless": 3,
    "wins": 1,
-   "xg_against": 6.05,
-   "xg_diff": -2.3,
-   "xg_for": 3.75,
-   "xg_games": 4,
-   "xpoints": 4.37
+   "xg_against": 7.98,
+   "xg_diff": -3.63,
+   "xg_for": 4.35,
+   "xg_games": 5,
+   "xpoints": 4.89
   },
   "season_all": {
    "away_record": "2-5-6",
@@ -1002,11 +1032,11 @@
    "unbeaten": 0,
    "winless": 3,
    "wins": 7,
-   "xg_against": 24.59,
-   "xg_diff": -3.44,
-   "xg_for": 21.15,
-   "xg_games": 16,
-   "xpoints": 21.33
+   "xg_against": 26.52,
+   "xg_diff": -4.77,
+   "xg_for": 21.75,
+   "xg_games": 17,
+   "xpoints": 21.86
   },
   "season_league": {
    "away_record": "1-4-4",
@@ -1027,20 +1057,20 @@
    "unbeaten": 0,
    "winless": 3,
    "wins": 4,
-   "xg_against": 24.59,
-   "xg_diff": -3.44,
-   "xg_for": 21.15,
-   "xg_games": 16,
-   "xpoints": 21.33
+   "xg_against": 26.52,
+   "xg_diff": -4.77,
+   "xg_for": 21.75,
+   "xg_games": 17,
+   "xpoints": 21.86
   }
  },
  "schema_version": 1,
  "season": "2026-27",
  "sources": {
   "espn_summary": true,
-  "footballdata_market": false,
-  "footballdata_row": false,
-  "footballdata_xg": false
+  "footballdata_market": true,
+  "footballdata_row": true,
+  "footballdata_xg": true
  },
  "table": {
   "as_of": "when the ESPN summary was fetched, not full time",
@@ -1233,7 +1263,11 @@
   }
  },
  "xg": {
-  "available": false,
-  "source": null
+  "available": true,
+  "diff": -1.33,
+  "motherwell": 0.6,
+  "opponent": 1.93,
+  "source": "football-data.co.uk",
+  "xpoints": 0.52
  }
 }
