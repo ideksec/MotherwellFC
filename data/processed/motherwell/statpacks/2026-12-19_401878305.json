@@ -217,7 +217,7 @@
  "footballdata_stats": {
   "available": false
  },
- "generated_at": "2026-12-20T09:06:55Z",
+ "generated_at": "2026-12-21T10:14:30Z",
  "lineups": {
   "motherwell": {
    "bench": [
@@ -1007,31 +1007,31 @@
    {
     "draws": 3,
     "espn_id": "257",
-    "goal_difference": 19,
+    "goal_difference": 22,
     "losses": 1,
-    "played": 17,
-    "points": 42,
+    "played": 18,
+    "points": 45,
     "rank": 1,
     "team": "Rangers",
-    "wins": 13
+    "wins": 14
    },
    {
     "draws": 1,
     "espn_id": "256",
-    "goal_difference": 25,
+    "goal_difference": 28,
     "losses": 3,
-    "played": 17,
-    "points": 40,
+    "played": 18,
+    "points": 43,
     "rank": 2,
     "team": "Celtic",
-    "wins": 13
+    "wins": 14
    },
    {
     "draws": 2,
     "espn_id": "262",
-    "goal_difference": 25,
-    "losses": 4,
-    "played": 17,
+    "goal_difference": 22,
+    "losses": 5,
+    "played": 18,
     "points": 35,
     "rank": 3,
     "team": "Heart of Midlothian",
@@ -1105,24 +1105,24 @@
    },
    {
     "draws": 3,
-    "espn_id": "263",
-    "goal_difference": -7,
-    "losses": 10,
-    "played": 18,
-    "points": 18,
-    "rank": 10,
-    "team": "Aberdeen",
-    "wins": 5
-   },
-   {
-    "draws": 3,
     "espn_id": "258",
     "goal_difference": -8,
     "losses": 10,
     "played": 18,
     "points": 18,
-    "rank": 11,
+    "rank": 10,
     "team": "Hibernian",
+    "wins": 5
+   },
+   {
+    "draws": 3,
+    "espn_id": "263",
+    "goal_difference": -10,
+    "losses": 11,
+    "played": 19,
+    "points": 18,
+    "rank": 11,
+    "team": "Aberdeen",
     "wins": 5
    },
    {
