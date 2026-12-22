@@ -215,9 +215,27 @@
  ],
  "figure": "reports/motherwell/figures/2026-12-19_vs-dundee.png",
  "footballdata_stats": {
-  "available": false
+  "available": true,
+  "motherwell": {
+   "corners": 3,
+   "fouls": 10,
+   "ht_goals": 1,
+   "red_cards": 0,
+   "shots": 10,
+   "shots_on_target": 2,
+   "yellow_cards": 2
+  },
+  "opponent": {
+   "corners": 2,
+   "fouls": 6,
+   "ht_goals": 0,
+   "red_cards": 0,
+   "shots": 16,
+   "shots_on_target": 0,
+   "yellow_cards": 2
+  }
  },
- "generated_at": "2026-12-21T10:14:30Z",
+ "generated_at": "2026-12-22T09:56:02Z",
  "lineups": {
   "motherwell": {
    "bench": [
@@ -775,7 +793,21 @@
   }
  },
  "market": {
-  "available": false
+  "actual_points": 3,
+  "available": true,
+  "draw_prob": 0.243,
+  "expected_points": 1.82,
+  "favourite": "motherwell",
+  "motherwell_loss_prob": 0.231,
+  "motherwell_win_prob": 0.526,
+  "odds": {
+   "away": 4.1,
+   "draw": 3.9,
+   "home": 1.8
+  },
+  "over_2_5_price": 1.7,
+  "points_vs_market": 1.18,
+  "source": "football-data.co.uk (Bet365 pre-match)"
  },
  "match": {
   "attendance": 6332,
@@ -809,9 +841,7 @@
   "status": "STATUS_FULL_TIME",
   "venue": "Fir Park"
  },
- "notes": [
-  "xG unavailable: football-data row not yet published"
- ],
+ "notes": [],
  "player_lines": {
   "motherwell": {
    "assists": [
@@ -900,11 +930,11 @@
    "unbeaten": 1,
    "winless": 0,
    "wins": 2,
-   "xg_against": 4.94,
-   "xg_diff": -1.01,
-   "xg_for": 3.93,
-   "xg_games": 4,
-   "xpoints": 4.72
+   "xg_against": 6.01,
+   "xg_diff": -0.8,
+   "xg_for": 5.21,
+   "xg_games": 5,
+   "xpoints": 6.23
   },
   "last5_league": {
    "clean_sheets": 2,
@@ -922,11 +952,11 @@
    "unbeaten": 1,
    "winless": 0,
    "wins": 2,
-   "xg_against": 4.94,
-   "xg_diff": -1.01,
-   "xg_for": 3.93,
-   "xg_games": 4,
-   "xpoints": 4.72
+   "xg_against": 6.01,
+   "xg_diff": -0.8,
+   "xg_for": 5.21,
+   "xg_games": 5,
+   "xpoints": 6.23
   },
   "season_all": {
    "away_record": "2-5-6",
@@ -947,11 +977,11 @@
    "unbeaten": 1,
    "winless": 0,
    "wins": 8,
-   "xg_against": 26.52,
-   "xg_diff": -4.77,
-   "xg_for": 21.75,
-   "xg_games": 17,
-   "xpoints": 21.86
+   "xg_against": 27.59,
+   "xg_diff": -4.56,
+   "xg_for": 23.03,
+   "xg_games": 18,
+   "xpoints": 23.37
   },
   "season_league": {
    "away_record": "1-4-4",
@@ -972,20 +1002,20 @@
    "unbeaten": 1,
    "winless": 0,
    "wins": 5,
-   "xg_against": 26.52,
-   "xg_diff": -4.77,
-   "xg_for": 21.75,
-   "xg_games": 17,
-   "xpoints": 21.86
+   "xg_against": 27.59,
+   "xg_diff": -4.56,
+   "xg_for": 23.03,
+   "xg_games": 18,
+   "xpoints": 23.37
   }
  },
  "schema_version": 1,
  "season": "2026-27",
  "sources": {
   "espn_summary": true,
-  "footballdata_market": false,
-  "footballdata_row": false,
-  "footballdata_xg": false
+  "footballdata_market": true,
+  "footballdata_row": true,
+  "footballdata_xg": true
  },
  "table": {
   "as_of": "when the ESPN summary was fetched, not full time",
@@ -1178,7 +1208,11 @@
   }
  },
  "xg": {
-  "available": false,
-  "source": null
+  "available": true,
+  "diff": 0.21,
+  "motherwell": 1.28,
+  "opponent": 1.07,
+  "source": "football-data.co.uk",
+  "xpoints": 1.51
  }
 }
