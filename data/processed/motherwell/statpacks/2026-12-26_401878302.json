@@ -165,7 +165,7 @@
  "footballdata_stats": {
   "available": false
  },
- "generated_at": "2026-12-27T09:56:12Z",
+ "generated_at": "2026-12-28T10:59:08Z",
  "lineups": {
   "motherwell": {
    "bench": [
@@ -1010,13 +1010,13 @@
    {
     "draws": 2,
     "espn_id": "262",
-    "goal_difference": 22,
+    "goal_difference": 23,
     "losses": 5,
-    "played": 18,
-    "points": 35,
+    "played": 19,
+    "points": 38,
     "rank": 3,
     "team": "Heart of Midlothian",
-    "wins": 11
+    "wins": 12
    },
    {
     "draws": 5,
@@ -1098,9 +1098,9 @@
    {
     "draws": 3,
     "espn_id": "258",
-    "goal_difference": -8,
-    "losses": 10,
-    "played": 18,
+    "goal_difference": -9,
+    "losses": 11,
+    "played": 19,
     "points": 18,
     "rank": 11,
     "team": "Hibernian",
