@@ -1,0 +1,1193 @@
+{
+ "events": [
+  {
+   "kind": "goal",
+   "label": "Goal",
+   "minute": 8,
+   "minute_display": "8'",
+   "period": 1,
+   "player": "Lukas Fadinger",
+   "scoring": true,
+   "team": "motherwell",
+   "team_name": "Motherwell",
+   "text": "Lukas Fadinger (Motherwell) Goal at 8'"
+  },
+  {
+   "kind": "red_card",
+   "label": "Red Card",
+   "minute": 20,
+   "minute_display": "20'",
+   "period": 1,
+   "player": "Lukas Fadinger",
+   "scoring": false,
+   "team": "motherwell",
+   "team_name": "Motherwell",
+   "text": "Lukas Fadinger (Motherwell) Red Card at 20'"
+  },
+  {
+   "kind": "penalty_goal",
+   "label": "Penalty - Scored",
+   "minute": 21,
+   "minute_display": "21'",
+   "period": 1,
+   "player": "Kevin Nisbet",
+   "scoring": true,
+   "team": "opponent",
+   "team_name": "Aberdeen",
+   "text": "Kevin Nisbet (Aberdeen) Penalty - Scored at 21'"
+  },
+  {
+   "kind": "substitution",
+   "label": "Substitution",
+   "minute": 25,
+   "minute_display": "25'",
+   "period": 1,
+   "player": "Dylan Levitt",
+   "player_off": "Tom Sparrow",
+   "player_on": "Dylan Levitt",
+   "scoring": false,
+   "team": "motherwell",
+   "team_name": "Motherwell",
+   "text": "Dylan Levitt (Motherwell) Substitution at 25'"
+  },
+  {
+   "kind": "yellow_card",
+   "label": "Yellow Card",
+   "minute": 39,
+   "minute_display": "39'",
+   "period": 1,
+   "player": "Jack Milne",
+   "scoring": false,
+   "team": "opponent",
+   "team_name": "Aberdeen",
+   "text": "Jack Milne (Aberdeen) Yellow Card at 39'"
+  },
+  {
+   "kind": "yellow_card",
+   "label": "Yellow Card",
+   "minute": 43,
+   "minute_display": "43'",
+   "period": 1,
+   "player": "Regan Charles-Cook",
+   "scoring": false,
+   "team": "motherwell",
+   "team_name": "Motherwell",
+   "text": "Regan Charles-Cook (Motherwell) Yellow Card at 43'"
+  },
+  {
+   "kind": "substitution",
+   "label": "Substitution",
+   "minute": 45,
+   "minute_display": "45'",
+   "period": 2,
+   "player": "Nesta Guinness-Walker",
+   "player_off": "Nicky Devlin",
+   "player_on": "Nesta Guinness-Walker",
+   "scoring": false,
+   "team": "opponent",
+   "team_name": "Aberdeen",
+   "text": "Nesta Guinness-Walker (Aberdeen) Substitution at 45'"
+  },
+  {
+   "kind": "substitution",
+   "label": "Substitution",
+   "minute": 45,
+   "minute_display": "45'",
+   "period": 2,
+   "player": "Ayoub Mouloua",
+   "player_off": "Tony Yogane",
+   "player_on": "Ayoub Mouloua",
+   "scoring": false,
+   "team": "opponent",
+   "team_name": "Aberdeen",
+   "text": "Ayoub Mouloua (Aberdeen) Substitution at 45'"
+  },
+  {
+   "kind": "substitution",
+   "label": "Substitution",
+   "minute": 45,
+   "minute_display": "45'",
+   "period": 2,
+   "player": "Jordan McGhee",
+   "player_off": "Regan Charles-Cook",
+   "player_on": "Jordan McGhee",
+   "scoring": false,
+   "team": "motherwell",
+   "team_name": "Motherwell",
+   "text": "Jordan McGhee (Motherwell) Substitution at 45'"
+  },
+  {
+   "kind": "substitution",
+   "label": "Substitution",
+   "minute": 61,
+   "minute_display": "61'",
+   "period": 2,
+   "player": "Stuart Armstrong",
+   "player_off": "Gavin Molloy",
+   "player_on": "Stuart Armstrong",
+   "scoring": false,
+   "team": "opponent",
+   "team_name": "Aberdeen",
+   "text": "Stuart Armstrong (Aberdeen) Substitution at 61'"
+  },
+  {
+   "kind": "substitution",
+   "label": "Substitution",
+   "minute": 63,
+   "minute_display": "63'",
+   "period": 2,
+   "player": "Jardell Kanga",
+   "player_off": "Alexander Lowry",
+   "player_on": "Jardell Kanga",
+   "scoring": false,
+   "team": "motherwell",
+   "team_name": "Motherwell",
+   "text": "Jardell Kanga (Motherwell) Substitution at 63'"
+  },
+  {
+   "kind": "substitution",
+   "label": "Substitution",
+   "minute": 70,
+   "minute_display": "70'",
+   "period": 2,
+   "player": "Andrew Fasanya",
+   "player_off": "Hicham Mahou",
+   "player_on": "Andrew Fasanya",
+   "scoring": false,
+   "team": "opponent",
+   "team_name": "Aberdeen",
+   "text": "Andrew Fasanya (Aberdeen) Substitution at 70'"
+  },
+  {
+   "kind": "substitution",
+   "label": "Substitution",
+   "minute": 78,
+   "minute_display": "78'",
+   "period": 2,
+   "player": "Seb Palmer-Houlden",
+   "player_off": "Tawanda Maswanhise",
+   "player_on": "Seb Palmer-Houlden",
+   "scoring": false,
+   "team": "motherwell",
+   "team_name": "Motherwell",
+   "text": "Seb Palmer-Houlden (Motherwell) Substitution at 78'"
+  },
+  {
+   "kind": "substitution",
+   "label": "Substitution",
+   "minute": 79,
+   "minute_display": "79'",
+   "period": 2,
+   "player": "Ante Palaversa",
+   "player_off": "Alexander Briedl",
+   "player_on": "Ante Palaversa",
+   "scoring": false,
+   "team": "opponent",
+   "team_name": "Aberdeen",
+   "text": "Ante Palaversa (Aberdeen) Substitution at 79'"
+  }
+ ],
+ "figure": "reports/motherwell/figures/2026-12-30_at-aberdeen.png",
+ "footballdata_stats": {
+  "available": false
+ },
+ "generated_at": "2026-12-31T10:23:46Z",
+ "lineups": {
+  "motherwell": {
+   "bench": [
+    {
+     "espn_id": "362500",
+     "jersey": "15",
+     "minutes_est": null,
+     "name": "Eythor Bj\u00f8rgolfsson",
+     "off_minute": null,
+     "on_minute": null,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "288838",
+     "fouled": 1,
+     "jersey": "63",
+     "minutes_est": 65,
+     "name": "Dylan Levitt",
+     "off_minute": null,
+     "on_minute": 25,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": true,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "186166",
+     "fouled": 2,
+     "fouls": 1,
+     "jersey": "6",
+     "minutes_est": 45,
+     "name": "Jordan McGhee",
+     "off_minute": null,
+     "on_minute": 45,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": true,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "380027",
+     "fouled": 1,
+     "jersey": "13",
+     "minutes_est": 27,
+     "name": "Jardell Kanga",
+     "off_minute": null,
+     "on_minute": 63,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": true,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "243609",
+     "jersey": "14",
+     "minutes_est": null,
+     "name": "Callum Hendry",
+     "off_minute": null,
+     "on_minute": null,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "367146",
+     "jersey": "4",
+     "minutes_est": null,
+     "name": "Jamie Knight-Lebel",
+     "off_minute": null,
+     "on_minute": null,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "352909",
+     "jersey": "47",
+     "minutes_est": 12,
+     "name": "Seb Palmer-Houlden",
+     "off_minute": null,
+     "on_minute": 78,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": true,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "322989",
+     "jersey": "91",
+     "minutes_est": null,
+     "name": "Oluwatobi Oluwayemi",
+     "off_minute": null,
+     "on_minute": null,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "366702",
+     "jersey": "27",
+     "minutes_est": null,
+     "name": "Mikey Booth",
+     "off_minute": null,
+     "on_minute": null,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": false,
+     "subbed_out": false
+    }
+   ],
+   "formation": "4-2-3-1",
+   "starters": [
+    {
+     "espn_id": "297800",
+     "goals_conceded": 1,
+     "jersey": "1",
+     "minutes_est": 90,
+     "name": "Alex Paulsen",
+     "off_minute": null,
+     "on_minute": 0,
+     "position": "G",
+     "saves": 3,
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "330297",
+     "fouled": 2,
+     "goals_conceded": 1,
+     "jersey": "5",
+     "minutes_est": 90,
+     "name": "Martin Moormann",
+     "off_minute": null,
+     "on_minute": 0,
+     "position": "CD-L",
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "126345",
+     "goals_conceded": 1,
+     "jersey": "16",
+     "minutes_est": 90,
+     "name": "Paul McGinn",
+     "off_minute": null,
+     "on_minute": 0,
+     "position": "CD-R",
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "243554",
+     "fouled": 1,
+     "fouls": 1,
+     "goals_conceded": 1,
+     "jersey": "45",
+     "minutes_est": 90,
+     "name": "Emmanuel Longelo",
+     "off_minute": null,
+     "on_minute": 0,
+     "position": "LB",
+     "shots": 2,
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "assists": 1,
+     "espn_id": "336926",
+     "fouls": 1,
+     "goals_conceded": 1,
+     "jersey": "3",
+     "minutes_est": 90,
+     "name": "Jake Girdwood-Reich",
+     "off_minute": null,
+     "on_minute": 0,
+     "position": "RB",
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "291487",
+     "fouls": 1,
+     "goals_conceded": 1,
+     "jersey": "11",
+     "minutes_est": 63,
+     "name": "Alexander Lowry",
+     "off_minute": 63,
+     "on_minute": 0,
+     "position": "AM",
+     "shots": 4,
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": true
+    },
+    {
+     "espn_id": "274022",
+     "fouls": 1,
+     "goals": 1,
+     "jersey": "8",
+     "minutes_est": 90,
+     "name": "Lukas Fadinger",
+     "off_minute": null,
+     "on_minute": 0,
+     "position": "LM",
+     "red_cards": 1,
+     "shots": 1,
+     "shots_on_target": 1,
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "336927",
+     "goals_conceded": 1,
+     "jersey": "12",
+     "minutes_est": 90,
+     "name": "Oscar Priestman",
+     "off_minute": null,
+     "on_minute": 0,
+     "position": "RM",
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "307108",
+     "fouled": 2,
+     "fouls": 4,
+     "goals_conceded": 1,
+     "jersey": "18",
+     "minutes_est": 78,
+     "name": "Tawanda Maswanhise",
+     "off_minute": 78,
+     "on_minute": 0,
+     "position": "F",
+     "shots": 3,
+     "shots_on_target": 1,
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": true
+    },
+    {
+     "espn_id": "223826",
+     "fouled": 1,
+     "goals_conceded": 1,
+     "jersey": "17",
+     "minutes_est": 45,
+     "name": "Regan Charles-Cook",
+     "off_minute": 45,
+     "on_minute": 0,
+     "position": "AM-L",
+     "shots": 2,
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": true,
+     "yellow_cards": 1
+    },
+    {
+     "espn_id": "319094",
+     "goals_conceded": 1,
+     "jersey": "7",
+     "minutes_est": 25,
+     "name": "Tom Sparrow",
+     "off_minute": 25,
+     "on_minute": 0,
+     "position": "AM-R",
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": true
+    }
+   ],
+   "used_subs": 4
+  },
+  "opponent": {
+   "bench": [
+    {
+     "espn_id": "153572",
+     "fouls": 1,
+     "jersey": "17",
+     "minutes_est": 29,
+     "name": "Stuart Armstrong",
+     "off_minute": null,
+     "on_minute": 61,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": true,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "3110061",
+     "jersey": "53",
+     "minutes_est": 20,
+     "name": "Andrew Fasanya",
+     "off_minute": null,
+     "on_minute": 70,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": true,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "408153",
+     "fouls": 2,
+     "jersey": "9",
+     "minutes_est": 45,
+     "name": "Ayoub Mouloua",
+     "off_minute": null,
+     "on_minute": 45,
+     "position": "SUB",
+     "shots": 2,
+     "shots_on_target": 1,
+     "starter": false,
+     "subbed_in": true,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "282970",
+     "fouled": 1,
+     "jersey": "24",
+     "minutes_est": 45,
+     "name": "Nesta Guinness-Walker",
+     "off_minute": null,
+     "on_minute": 45,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": true,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "276581",
+     "jersey": "18",
+     "minutes_est": 11,
+     "name": "Ante Palaversa",
+     "off_minute": null,
+     "on_minute": 79,
+     "position": "SUB",
+     "shots": 1,
+     "starter": false,
+     "subbed_in": true,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "274560",
+     "jersey": "4",
+     "minutes_est": null,
+     "name": "Kristers Tobers",
+     "off_minute": null,
+     "on_minute": null,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "324755",
+     "jersey": "40",
+     "minutes_est": null,
+     "name": "Findlay Marshall",
+     "off_minute": null,
+     "on_minute": null,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "354877",
+     "jersey": "3",
+     "minutes_est": null,
+     "name": "Mitchel Frame",
+     "off_minute": null,
+     "on_minute": null,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "321060",
+     "jersey": "30",
+     "minutes_est": null,
+     "name": "Daniel Klein",
+     "off_minute": null,
+     "on_minute": null,
+     "position": "SUB",
+     "starter": false,
+     "subbed_in": false,
+     "subbed_out": false
+    }
+   ],
+   "formation": "4-2-3-1",
+   "starters": [
+    {
+     "espn_id": "172005",
+     "goals_conceded": 1,
+     "jersey": "27",
+     "minutes_est": 90,
+     "name": "Marius M\u00fcller",
+     "off_minute": null,
+     "on_minute": 0,
+     "position": "G",
+     "saves": 1,
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "284741",
+     "fouled": 3,
+     "fouls": 2,
+     "goals_conceded": 1,
+     "jersey": "5",
+     "minutes_est": 90,
+     "name": "Mats Knoester",
+     "off_minute": null,
+     "on_minute": 0,
+     "position": "CD-L",
+     "shots": 1,
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "322761",
+     "fouled": 1,
+     "fouls": 1,
+     "goals_conceded": 1,
+     "jersey": "22",
+     "minutes_est": 90,
+     "name": "Jack Milne",
+     "off_minute": null,
+     "on_minute": 0,
+     "position": "CD-R",
+     "shots": 2,
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": false,
+     "yellow_cards": 1
+    },
+    {
+     "espn_id": "385545",
+     "fouled": 1,
+     "fouls": 2,
+     "goals_conceded": 1,
+     "jersey": "21",
+     "minutes_est": 61,
+     "name": "Gavin Molloy",
+     "off_minute": 61,
+     "on_minute": 0,
+     "position": "LB",
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": true
+    },
+    {
+     "espn_id": "147108",
+     "goals_conceded": 1,
+     "jersey": "2",
+     "minutes_est": 45,
+     "name": "Nicky Devlin",
+     "off_minute": 45,
+     "on_minute": 0,
+     "position": "RB",
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": true
+    },
+    {
+     "espn_id": "250856",
+     "goals_conceded": 1,
+     "jersey": "14",
+     "minutes_est": 70,
+     "name": "Hicham Mahou",
+     "off_minute": 70,
+     "on_minute": 0,
+     "position": "AM",
+     "shots": 1,
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": true
+    },
+    {
+     "espn_id": "364525",
+     "fouled": 1,
+     "goals_conceded": 1,
+     "jersey": "10",
+     "minutes_est": 79,
+     "name": "Alexander Briedl",
+     "off_minute": 79,
+     "on_minute": 0,
+     "position": "LM",
+     "shots": 1,
+     "shots_on_target": 1,
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": true
+    },
+    {
+     "espn_id": "266493",
+     "fouls": 1,
+     "goals_conceded": 1,
+     "jersey": "32",
+     "minutes_est": 90,
+     "name": "Aremu Afeez",
+     "off_minute": null,
+     "on_minute": 0,
+     "position": "RM",
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "223369",
+     "fouls": 1,
+     "goals": 1,
+     "goals_conceded": 1,
+     "jersey": "15",
+     "minutes_est": 90,
+     "name": "Kevin Nisbet",
+     "off_minute": null,
+     "on_minute": 0,
+     "position": "F",
+     "shots": 5,
+     "shots_on_target": 1,
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": false
+    },
+    {
+     "espn_id": "387787",
+     "fouls": 1,
+     "goals_conceded": 1,
+     "jersey": "7",
+     "minutes_est": 45,
+     "name": "Tony Yogane",
+     "off_minute": 45,
+     "on_minute": 0,
+     "position": "AM-L",
+     "shots": 1,
+     "shots_on_target": 1,
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": true
+    },
+    {
+     "espn_id": "191442",
+     "fouled": 1,
+     "goals_conceded": 1,
+     "jersey": "28",
+     "minutes_est": 90,
+     "name": "Christopher Cadden",
+     "off_minute": null,
+     "on_minute": 0,
+     "position": "AM-R",
+     "starter": true,
+     "subbed_in": false,
+     "subbed_out": false
+    }
+   ],
+   "used_subs": 5
+  }
+ },
+ "market": {
+  "available": false
+ },
+ "match": {
+  "attendance": 17125,
+  "city": "Aberdeen",
+  "competition": {
+   "code": "sco.1",
+   "name": "Scottish Premiership"
+  },
+  "date": "2026-12-30",
+  "decided_by": "ft",
+  "espn_id": "401878296",
+  "home_away": "away",
+  "kickoff_utc": "2026-12-30T19:45Z",
+  "leg": null,
+  "neutral_site": false,
+  "opponent": {
+   "abbrev": "ABE",
+   "espn_id": "263",
+   "name": "Aberdeen",
+   "slug": "aberdeen"
+  },
+  "referee": null,
+  "result": "D",
+  "round": "First Phase",
+  "score": {
+   "motherwell": 1,
+   "opponent": 1
+  },
+  "season": "2026-27 Scottish Premiership, First Phase",
+  "shootout": null,
+  "status": "STATUS_FULL_TIME",
+  "venue": "Pittodrie Stadium"
+ },
+ "notes": [
+  "xG unavailable: football-data row not yet published"
+ ],
+ "player_lines": {
+  "motherwell": {
+   "assists": [
+    {
+     "assists": 1,
+     "name": "Jake Girdwood-Reich"
+    }
+   ],
+   "booked": [
+    "Regan Charles-Cook"
+   ],
+   "most_shots": [
+    {
+     "name": "Alexander Lowry",
+     "shots": 4
+    },
+    {
+     "name": "Tawanda Maswanhise",
+     "shots": 3
+    },
+    {
+     "name": "Emmanuel Longelo",
+     "shots": 2
+    }
+   ],
+   "most_shots_on_target": [
+    {
+     "name": "Lukas Fadinger",
+     "shots_on_target": 1
+    },
+    {
+     "name": "Tawanda Maswanhise",
+     "shots_on_target": 1
+    }
+   ],
+   "players_used": 15,
+   "scorers": [
+    {
+     "goals": 1,
+     "name": "Lukas Fadinger"
+    }
+   ],
+   "sent_off": [
+    "Lukas Fadinger"
+   ]
+  },
+  "opponent": {
+   "assists": [],
+   "booked": [
+    "Jack Milne"
+   ],
+   "most_shots": [
+    {
+     "name": "Kevin Nisbet",
+     "shots": 5
+    },
+    {
+     "name": "Jack Milne",
+     "shots": 2
+    },
+    {
+     "name": "Ayoub Mouloua",
+     "shots": 2
+    }
+   ],
+   "most_shots_on_target": [
+    {
+     "name": "Alexander Briedl",
+     "shots_on_target": 1
+    },
+    {
+     "name": "Kevin Nisbet",
+     "shots_on_target": 1
+    },
+    {
+     "name": "Tony Yogane",
+     "shots_on_target": 1
+    }
+   ],
+   "players_used": 16,
+   "scorers": [
+    {
+     "goals": 1,
+     "name": "Kevin Nisbet"
+    }
+   ],
+   "sent_off": []
+  }
+ },
+ "rolling": {
+  "last5_all": {
+   "clean_sheets": 1,
+   "draws": 2,
+   "failed_to_score": 2,
+   "form": "LLWDD",
+   "games": 5,
+   "goal_diff": -2,
+   "goals_against": 6,
+   "goals_for": 4,
+   "losses": 2,
+   "points": 5,
+   "ppg": 1.0,
+   "streak": "D2",
+   "unbeaten": 3,
+   "winless": 2,
+   "wins": 1,
+   "xg_against": 7.39,
+   "xg_diff": -3.87,
+   "xg_for": 3.52,
+   "xg_games": 4,
+   "xpoints": 3.23
+  },
+  "last5_league": {
+   "clean_sheets": 1,
+   "draws": 2,
+   "failed_to_score": 2,
+   "form": "LLWDD",
+   "games": 5,
+   "goal_diff": -2,
+   "goals_against": 6,
+   "goals_for": 4,
+   "losses": 2,
+   "points": 5,
+   "ppg": 1.0,
+   "streak": "D2",
+   "unbeaten": 3,
+   "winless": 2,
+   "wins": 1,
+   "xg_against": 7.39,
+   "xg_diff": -3.87,
+   "xg_for": 3.52,
+   "xg_games": 4,
+   "xpoints": 3.23
+  },
+  "season_all": {
+   "away_record": "2-7-6",
+   "clean_sheets": 8,
+   "draws": 8,
+   "failed_to_score": 8,
+   "form": "WWWDDWLLLDWLLLLLLDWDLWDLLWDD",
+   "form_last5": "LLWDD",
+   "games": 28,
+   "goal_diff": -5,
+   "goals_against": 39,
+   "goals_for": 34,
+   "home_record": "6-1-6",
+   "losses": 12,
+   "points": 32,
+   "ppg": 1.14,
+   "streak": "D2",
+   "unbeaten": 3,
+   "winless": 2,
+   "wins": 8,
+   "xg_against": 30.5,
+   "xg_diff": -6.51,
+   "xg_for": 23.99,
+   "xg_games": 19,
+   "xpoints": 23.79
+  },
+  "season_league": {
+   "away_record": "1-6-4",
+   "clean_sheets": 5,
+   "draws": 7,
+   "failed_to_score": 7,
+   "form": "WDDWLLLLLLDWDLWDLLWDD",
+   "form_last5": "LLWDD",
+   "games": 21,
+   "goal_diff": -6,
+   "goals_against": 30,
+   "goals_for": 24,
+   "home_record": "4-1-5",
+   "losses": 9,
+   "points": 22,
+   "ppg": 1.05,
+   "streak": "D2",
+   "unbeaten": 3,
+   "winless": 2,
+   "wins": 5,
+   "xg_against": 30.5,
+   "xg_diff": -6.51,
+   "xg_for": 23.99,
+   "xg_games": 19,
+   "xpoints": 23.79
+  }
+ },
+ "schema_version": 1,
+ "season": "2026-27",
+ "sources": {
+  "espn_summary": true,
+  "footballdata_market": false,
+  "footballdata_row": false,
+  "footballdata_xg": false
+ },
+ "table": {
+  "as_of": "when the ESPN summary was fetched, not full time",
+  "motherwell": {
+   "draws": 7,
+   "espn_id": "266",
+   "gap_to_above": 1,
+   "gap_to_below": 0,
+   "goal_difference": -6,
+   "losses": 9,
+   "played": 21,
+   "points": 22,
+   "rank": 7,
+   "team": "Motherwell",
+   "teams": 12,
+   "wins": 5
+  },
+  "table": [
+   {
+    "draws": 3,
+    "espn_id": "257",
+    "goal_difference": 28,
+    "losses": 1,
+    "played": 20,
+    "points": 51,
+    "rank": 1,
+    "team": "Rangers",
+    "wins": 16
+   },
+   {
+    "draws": 2,
+    "espn_id": "256",
+    "goal_difference": 29,
+    "losses": 3,
+    "played": 20,
+    "points": 47,
+    "rank": 2,
+    "team": "Celtic",
+    "wins": 15
+   },
+   {
+    "draws": 3,
+    "espn_id": "262",
+    "goal_difference": 23,
+    "losses": 5,
+    "played": 20,
+    "points": 39,
+    "rank": 3,
+    "team": "Heart of Midlothian",
+    "wins": 12
+   },
+   {
+    "draws": 5,
+    "espn_id": "264",
+    "goal_difference": -4,
+    "losses": 7,
+    "played": 20,
+    "points": 29,
+    "rank": 4,
+    "team": "Dundee United",
+    "wins": 8
+   },
+   {
+    "draws": 6,
+    "espn_id": "254",
+    "goal_difference": 3,
+    "losses": 8,
+    "played": 21,
+    "points": 27,
+    "rank": 5,
+    "team": "Falkirk",
+    "wins": 7
+   },
+   {
+    "draws": 2,
+    "espn_id": "261",
+    "goal_difference": -15,
+    "losses": 12,
+    "played": 21,
+    "points": 23,
+    "rank": 6,
+    "team": "Dundee",
+    "wins": 7
+   },
+   {
+    "draws": 7,
+    "espn_id": "266",
+    "goal_difference": -6,
+    "losses": 9,
+    "played": 21,
+    "points": 22,
+    "rank": 7,
+    "team": "Motherwell",
+    "wins": 5
+   },
+   {
+    "draws": 7,
+    "espn_id": "267",
+    "goal_difference": -7,
+    "losses": 8,
+    "played": 20,
+    "points": 22,
+    "rank": 8,
+    "team": "St Johnstone",
+    "wins": 5
+   },
+   {
+    "draws": 4,
+    "espn_id": "263",
+    "goal_difference": -9,
+    "losses": 11,
+    "played": 21,
+    "points": 22,
+    "rank": 9,
+    "team": "Aberdeen",
+    "wins": 6
+   },
+   {
+    "draws": 3,
+    "espn_id": "258",
+    "goal_difference": -8,
+    "losses": 11,
+    "played": 20,
+    "points": 21,
+    "rank": 10,
+    "team": "Hibernian",
+    "wins": 6
+   },
+   {
+    "draws": 3,
+    "espn_id": "260",
+    "goal_difference": -16,
+    "losses": 12,
+    "played": 21,
+    "points": 21,
+    "rank": 11,
+    "team": "Kilmarnock",
+    "wins": 6
+   },
+   {
+    "draws": 3,
+    "espn_id": "250",
+    "goal_difference": -18,
+    "losses": 12,
+    "played": 21,
+    "points": 21,
+    "rank": 12,
+    "team": "St Mirren",
+    "wins": 6
+   }
+  ]
+ },
+ "team_stats": {
+  "available": true,
+  "motherwell": {
+   "clearances": 45,
+   "corners": 4,
+   "fouls": 9,
+   "offsides": 1,
+   "pass_pct": 0.7,
+   "passes": 278,
+   "passes_accurate": 208,
+   "possession_pct": 30.8,
+   "red_cards": 1,
+   "saves": 3,
+   "shots": 12,
+   "shots_blocked": 4,
+   "shots_on_target": 2,
+   "tackles": 18,
+   "tackles_won": 6,
+   "yellow_cards": 1
+  },
+  "opponent": {
+   "clearances": 20,
+   "corners": 7,
+   "fouls": 11,
+   "offsides": 1,
+   "pass_pct": 0.9,
+   "passes": 622,
+   "passes_accurate": 555,
+   "possession_pct": 69.2,
+   "red_cards": 0,
+   "saves": 1,
+   "shots": 14,
+   "shots_blocked": 1,
+   "shots_on_target": 4,
+   "tackles": 14,
+   "tackles_won": 8,
+   "yellow_cards": 1
+  }
+ },
+ "xg": {
+  "available": false,
+  "source": null
+ }
+}
