@@ -189,9 +189,27 @@
  ],
  "figure": "reports/motherwell/figures/2026-12-30_at-aberdeen.png",
  "footballdata_stats": {
-  "available": false
+  "available": true,
+  "motherwell": {
+   "corners": 4,
+   "fouls": 9,
+   "ht_goals": 1,
+   "red_cards": 1,
+   "shots": 12,
+   "shots_on_target": 2,
+   "yellow_cards": 1
+  },
+  "opponent": {
+   "corners": 7,
+   "fouls": 11,
+   "ht_goals": 1,
+   "red_cards": 0,
+   "shots": 14,
+   "shots_on_target": 4,
+   "yellow_cards": 1
+  }
  },
- "generated_at": "2026-12-31T10:23:46Z",
+ "generated_at": "2027-01-01T10:48:50Z",
  "lineups": {
   "motherwell": {
    "bench": [
@@ -766,7 +784,21 @@
   }
  },
  "market": {
-  "available": false
+  "actual_points": 1,
+  "available": true,
+  "draw_prob": 0.253,
+  "expected_points": 1.19,
+  "favourite": "opponent",
+  "motherwell_loss_prob": 0.435,
+  "motherwell_win_prob": 0.312,
+  "odds": {
+   "away": 3.0,
+   "draw": 3.7,
+   "home": 2.15
+  },
+  "over_2_5_price": 1.67,
+  "points_vs_market": -0.19,
+  "source": "football-data.co.uk (Bet365 pre-match)"
  },
  "match": {
   "attendance": 17125,
@@ -800,9 +832,7 @@
   "status": "STATUS_FULL_TIME",
   "venue": "Pittodrie Stadium"
  },
- "notes": [
-  "xG unavailable: football-data row not yet published"
- ],
+ "notes": [],
  "player_lines": {
   "motherwell": {
    "assists": [
@@ -909,11 +939,11 @@
    "unbeaten": 3,
    "winless": 2,
    "wins": 1,
-   "xg_against": 7.39,
-   "xg_diff": -3.87,
-   "xg_for": 3.52,
-   "xg_games": 4,
-   "xpoints": 3.23
+   "xg_against": 9.1,
+   "xg_diff": -4.61,
+   "xg_for": 4.49,
+   "xg_games": 5,
+   "xpoints": 4.11
   },
   "last5_league": {
    "clean_sheets": 1,
@@ -931,11 +961,11 @@
    "unbeaten": 3,
    "winless": 2,
    "wins": 1,
-   "xg_against": 7.39,
-   "xg_diff": -3.87,
-   "xg_for": 3.52,
-   "xg_games": 4,
-   "xpoints": 3.23
+   "xg_against": 9.1,
+   "xg_diff": -4.61,
+   "xg_for": 4.49,
+   "xg_games": 5,
+   "xpoints": 4.11
   },
   "season_all": {
    "away_record": "2-7-6",
@@ -956,11 +986,11 @@
    "unbeaten": 3,
    "winless": 2,
    "wins": 8,
-   "xg_against": 30.5,
-   "xg_diff": -6.51,
-   "xg_for": 23.99,
-   "xg_games": 19,
-   "xpoints": 23.79
+   "xg_against": 32.21,
+   "xg_diff": -7.25,
+   "xg_for": 24.96,
+   "xg_games": 20,
+   "xpoints": 24.67
   },
   "season_league": {
    "away_record": "1-6-4",
@@ -981,20 +1011,20 @@
    "unbeaten": 3,
    "winless": 2,
    "wins": 5,
-   "xg_against": 30.5,
-   "xg_diff": -6.51,
-   "xg_for": 23.99,
-   "xg_games": 19,
-   "xpoints": 23.79
+   "xg_against": 32.21,
+   "xg_diff": -7.25,
+   "xg_for": 24.96,
+   "xg_games": 20,
+   "xpoints": 24.67
   }
  },
  "schema_version": 1,
  "season": "2026-27",
  "sources": {
   "espn_summary": true,
-  "footballdata_market": false,
-  "footballdata_row": false,
-  "footballdata_xg": false
+  "footballdata_market": true,
+  "footballdata_row": true,
+  "footballdata_xg": true
  },
  "table": {
   "as_of": "when the ESPN summary was fetched, not full time",
@@ -1187,7 +1217,11 @@
   }
  },
  "xg": {
-  "available": false,
-  "source": null
+  "available": true,
+  "diff": -0.74,
+  "motherwell": 0.97,
+  "opponent": 1.71,
+  "source": "football-data.co.uk",
+  "xpoints": 0.88
  }
 }
